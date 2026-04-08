@@ -1,0 +1,21 @@
+title: Syler Wagner
+description: >-
+  Software engineer, builder, and tinkerer.
+baseurl: ""
+url: ""
+
+twitter_username: NoTranslationL
+github_username: NoTranslationLayer
+reddit_username: NoTranslationLayer
+
+markdown: kramdown
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
