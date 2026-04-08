@@ -1,17 +1,10 @@
 ---
 layout: default
+title: Posts
+permalink: /posts/
 ---
 
-<header class="page-header">
-  <div class="container">
-    <h1>{{ page.title }}</h1>
-    {% if page.subtitle %}
-    <p class="lead">{{ page.subtitle }}</p>
-    {% endif %}
-  </div>
-</header>
-
-<section class="section" style="padding-top: 0;">
+<section class="page-body">
   <div class="container">
     {% assign posts = site.posts %}
     {% if posts.size > 0 %}
@@ -19,7 +12,7 @@ layout: default
       {% for post in posts %}
       <li class="post-item">
         <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+        <span class="post-date">- {{ post.date | date: "%B %-d, %Y" }}</span>
       </li>
       {% endfor %}
     </ul>

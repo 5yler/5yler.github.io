@@ -9,7 +9,7 @@ github_username: NoTranslationLayer
 reddit_username: NoTranslationLayer
 
 markdown: kramdown
-permalink: /blog/:title/
+permalink: /posts/:title/
 
 plugins:
   - jekyll-feed
